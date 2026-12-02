@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: #050b20;
+  --foreground: #f7f9ff;
+  --card: #0c1734;
+  --card-foreground: #f7f9ff;
+  --muted-foreground: #b4bedb;
+  --primary: #ff7900;
+  --primary-foreground: #050b20;
+  --success: #27d39b;
+  --success-foreground: #050b20;
+  --destructive: #ff8080;
+  --border: rgb(145 169 235 / 0.22);
+  --input: rgb(145 169 235 / 0.3);
+  --ring: #ff7900;
+  --radius: 1.375rem;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply bg-background;
+  }
+  body {
+    @apply font-sans text-foreground antialiased;
+    min-height: 100vh;
+    background: linear-gradient(rgb(3 8 25 / 0.78), rgb(3 8 25 / 0.92)),
+      url('/images/hero.png') center top / cover fixed;
+  }
+}
