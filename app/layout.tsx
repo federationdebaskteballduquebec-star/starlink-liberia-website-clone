@@ -11,7 +11,7 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: `${siteConfig.name} — Data Plans`,
+  title: `${siteConfig.name} — Data Plans | Powered by ${siteConfig.operator}`,
   description: siteConfig.description,
   icons: {
     icon: [

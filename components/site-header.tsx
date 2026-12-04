@@ -12,8 +12,17 @@ export function SiteHeader() {
           {`Fast, reliable satellite data — paid via ${siteConfig.paymentProvider}`}
         </p>
       </div>
-      <p className="text-sm text-muted-foreground">
-        Powered by <span className="font-semibold text-foreground">{siteConfig.operator}</span>
+      <p className="inline-flex items-center gap-3 self-start rounded-2xl bg-[#3d4452] px-4 py-2.5 text-sm text-white/80">
+        Powered by
+        <span className="grid size-10 place-items-center rounded-lg bg-primary text-center text-[9px] font-extrabold leading-none text-white">
+          Max it
+          <span className="mt-0.5 block tracking-wide">LR</span>
+        </span>
+        <span className="leading-tight">
+          <span className="block font-bold text-primary">Maxit</span>
+          <span className="block">Liberia</span>
+        </span>
+        <span className="sr-only">{siteConfig.operator}</span>
       </p>
     </header>
   )

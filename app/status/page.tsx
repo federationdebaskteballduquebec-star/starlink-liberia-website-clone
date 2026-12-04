@@ -37,7 +37,7 @@ export default async function StatusPage({ searchParams }: StatusPageProps) {
               Reference <span className="font-mono font-semibold text-foreground">{reference}</span>
             </p>
             <p className="mt-4 text-pretty text-sm text-muted-foreground">
-              Keep this reference for support. Your plan activates once payment is confirmed.
+              Presentation demo only. No payment was taken, and no mobile-money account was used.
             </p>
           </>
         ) : (

@@ -80,9 +80,7 @@ export function PlanDialog({ plan, onClose }: PlanDialogProps) {
               })}
             </ul>
             <p className="text-pretty text-sm text-muted-foreground">
-              {isFree
-                ? 'No payment needed for the free trial. We only need the number to activate.'
-                : `Next, we ask only for the number to activate. Payment is approved on ${siteConfig.paymentProvider}’s secure page.`}
+              {`Next is a simulated ${siteConfig.paymentProvider} checkout for this presentation. Use the sample PIN and code shown on that page. No payment is taken.`}
             </p>
           </div>
 

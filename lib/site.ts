@@ -11,13 +11,19 @@ export type Plan = {
 
 export const siteConfig = {
   name: 'Satellite to Cell',
-  operator: 'Your Company',
+  operator: 'Maxit Liberia',
   currency: 'LRD',
   paymentProvider: 'Orange Money',
   description:
-    'Satellite to Cell data plans. Pay securely with Orange Money; payment is approved on the provider’s hosted page.',
+    'Satellite to Cell data plans. A presentation demo of a simulated Orange Money checkout. No payment is taken.',
   paymentNote:
-    "You'll approve payment on Orange Money's secure page. We never see your PIN. Your plan activates automatically once Orange Money confirms the payment.",
+    'This presentation uses a simulated checkout. The sample PIN and code are shown on the page. No payment is taken, and nothing is sent to a mobile-money account.',
+} as const
+
+/** Sample values shown on the checkout page. Checked only in the browser. */
+export const demoCheckout = {
+  pin: '1234',
+  code: '482913',
 } as const
 
 export const plans: Plan[] = [
